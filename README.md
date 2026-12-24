@@ -9,7 +9,7 @@ The extension **never** clicks Reply / Comment. Publishing stays with you.
 
 ## Text provider
 
-Defaults are aimed at [BeatAPI Text](https://docs.beatapi.io) as one compatible provider. Change **base URL**, **model**, and **API key** in settings for any OpenAI-compatible endpoint.
+Defaults are aimed at [BeatAPI Text](https://beatapi.io/docs) as one compatible provider. Change **base URL**, **model**, and **API key** in settings for any OpenAI-compatible endpoint.
 
 | Field | Default |
 |---|---|

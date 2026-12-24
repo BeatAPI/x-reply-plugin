@@ -1,6 +1,6 @@
 /**
  * Public BeatAPI Text API model presets.
- * IDs taken from docs.beatapi.io/text-api/* (2026-09).
+ * IDs taken from beatapi.io/docs/text-api/* (2026-09).
  * Users may still type a custom model ID in settings.
  */
 import type { BeatApiModelPreset } from './types'
